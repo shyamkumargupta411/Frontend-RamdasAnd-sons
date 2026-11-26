@@ -186,8 +186,7 @@ export default function OwnerDashboard() {
                       {i.product_code}
                     </td>
                     <td className="px-4 py-3 text-xs text-slate-600">
-                      {i.spec_key}
-                    </td>
+                      {i.spec_key}          </td>
                     <td className="px-4 py-3 text-xs text-slate-500">
                       {i.unit_code}
                     </td>
