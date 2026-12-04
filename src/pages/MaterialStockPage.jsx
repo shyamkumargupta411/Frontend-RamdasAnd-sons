@@ -188,6 +188,7 @@ export default function MaterialStockPage() {
       shop_code: row.shop_code,
       shop_type: row.shop_type,
       variant_id: row.variant,
+      spec_key: row.spec_key,
       spec_label: row.spec_label,
       unit_code: row.unit_code,
       quantity: Number(row.quantity || 0),
